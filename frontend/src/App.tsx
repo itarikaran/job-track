@@ -1,8 +1,11 @@
 function App() {
   return (
-    <div className="App">
-      <h1>Job Track</h1>
+    <div className="min-h-screen flex items-center justify-center bg-slate-950">
+      <h1 className="text-4xl font-bold text-white">
+        JobTrack
+      </h1>
     </div>
   )
 }
+
 export default App
